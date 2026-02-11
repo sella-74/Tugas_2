@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistem Manajemen Siswa</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- ================= HERO SECTION ================= -->
+<section
+  class="text-white text-center py-5"
+  style="
+    background-image: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+    url('head.webp');
+    background-size: cover;
+    background-position: center;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+  "
+>
+  <div class="container">
+    <h1 class="display-3 fw-bold">Sistem Manajemen Siswa</h1>
+    <p class="lead">
+      Kelola data kehadiran, profil, dan status akademik siswa dengan mudah dan efisien
+    </p>
+    <div class="mt-4">
+      <a href="#tabel" class="btn btn-primary btn-lg me-2">Lihat Tabel</a>
+      <a href="#" class="btn btn-outline-light btn-lg">Panduan</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= BREADCRUMB ================= -->
+<nav class="container mt-4" aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="#">Home</a></li>
+    <li class="breadcrumb-item"><a href="#">Dashboard</a></li>
+    <li class="breadcrumb-item"><a href="#">Jurusan</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Data Siswa 2026</li>
+  </ol>
+</nav>
+
+<!-- ================= VISI & MISI ================= -->
+<section class="container my-5">
+  <h3 class="text-center mb-4">Visi & Misi Lembaga</h3>
+
+  <div class="row">
+    <div class="col-md-6 mb-3">
+      <div class="card h-100 shadow">
+        <div class="card-header bg-primary text-white fw-bold">Visi Sekolah</div>
+        <div class="card-body">
+          <p>
+            “Menciptakan insan bertakwa, berakhlak santun, optimis, lugas, 
+            terampil dan inovatif guna menjunjung martabat bangsa.”
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-6 mb-3">
+      <div class="card h-100 shadow">
+        <div class="card-header bg-success text-white fw-bold">Misi Sekolah</div>
+        <div class="card-body">
+          <ul>
+            <li>Meningkatkan kualitas pendidikan</li>
+            <li>Mengembangkan keterampilan siswa</li>
+            <li>Menanamkan nilai karakter dan disiplin</li>
+            <li>Mendorong inovasi dan kreativitas</li>
+          </ul>
+       
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CARD GROUP JURUSAN ================= -->
+<section class="container my-5">
+  <h3 class="text-center mb-4">Jurusan</h3>
+
+  <div class="row g-4">
+    <!-- RPL -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="PPLG.webp" class="card-img-top" alt="Jurusan RPL">
+        <div class="card-body">
+          <h5 class="card-title">RPL</h5>
+          <p class="card-text">Rekayasa Perangkat Lunak & gim.fokus pada codingh,web,dan mobile apps</p>
+          <h6 class="card-title">siswa:115</h6>
+          <h6 class="card-title">lab:4 ruangan</h6>
+       
+        </div>
+      </div>
+    </div>
+
+    <!-- TKJ -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="TKJ.webp" class="card-img-top" alt="Jurusan TKJ">
+        <div class="card-body">
+          <h5 class="card-title">TKJ</h5>
+          <p class="card-text">Teknik Komputer & komunikasi. ahli dalam infrastruktur server dan jaringan</p>
+          <h6 class="card-title">siswa:115</h6>
+          <h6 class="card-title">lab :3 ruangan</h6>
+        
+        </div>
+      </div>
+    </div>
+
+    <!-- DKV -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="kuliner.webp" class="card-img-top" alt="Kuliner">
+        <div class="card-body">
+          <h5 class="card-title">Kuliner</h5>
+          <p class="card-text">seni kuliner & tata boga menciptakan tenaga profesional di bidang hospital dan restoran</p>
+          <h6 class="card-title">siswa:115</h6>
+          <h6 class="card-title">dapur:3 standar industri</h6>
+        </div>
+      </div>
+    </div>
+
+    <!-- AKL -->
+    <div class="col-md-6">
+      <div class="card h-100">
+        <img src="BUSANA.webp" class="card-img-top" alt="Busana">
+        <div class="card-body">
+          <h5 class="card-title">Busana</h5>
+          <p class="card-text">Dsain dan proiduksi busana. fokus pada kreativitas fashion dan teknik menjahit modern</p>
+          <h6 class="card-title">siswa:90</h6>
+          <h6 class="card-title">studio:2 workshop</h6>
+        
+        </div>
+      </div>
+    </div>
+
+    <!-- OTKP -->
+    <div class="col-md-6">
+      <div class="card h-100">
+        <img src="Otomotif.webp" class="card-img-top" alt="Otomotif">
+        <div class="card-body">
+          <h5 class="card-title">Otomotif</h5>
+          <p class="card-text">teknik kendaran ringan. mempelajari, kelistrikan mobil, dan menejemen bengkel</p>
+          <h6 class="card-title">siswa:130</h6>
+          <h6 class="card-title">bengkel:1 unit proiduksi</h6>
+        
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ================= RESPONSIVE GRID ================= -->
+<section class="container my-5">
+  <div class="row">
+    <div class="col-md-8">
+      <h4>Informasi Jurusan</h4>
+      <p>
+        Setiap jurusan memiliki fokus pembelajaran dan kompetensi unggulan 
+        yang disesuaikan dengan kebutuhan industri.
+      </p>
+    </div>
+
+    <div class="col-md-4">
+      <div class="alert alert-info">
+        <strong>Pengumuman:</strong><br>
+        Pendaftaran siswa baru dibuka hingga 30 Juni.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TABEL DATA ================= -->
+<section id="tabel" class="container my-5">
+  <h3 class="text-center mb-4">Tabel Data Siswa</h3>
+
+  <table class="table table-bordered table-striped table-hover align-middle">
+    <thead class="table-dark text-center">
+      <tr>
+        <th>No</th>
+        <th>Foto</th>
+        <th>Nama</th>
+        <th>Kelas</th>
+        <th>Status</th>
+        <th>Aksi</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="text-center">
+        <td>1</td>
+        <td>
+          <img src="https://i.pravatar.cc/40?img=1" 
+               class="rounded-circle" 
+               width="40" height="40" 
+               alt="Andi">
+        </td>
+        <td class="text-start">Amel</td>
+        <td>X RPL 1</td>
+        <td><span class="badge bg-success">Aktif</span></td>
+        <td>
+          <button type="button" class="btn btn-sm btn-warning me-1">Edit</button>
+          <button type="button" class="btn btn-sm btn-danger">Hapus</button>
+        </td>
+      </tr>
+
+      <tr class="text-center">
+        <td>2</td>
+        <td>
+          <img src="https://i.pravatar.cc/40?img=2" 
+               class="rounded-circle" 
+               width="40" height="40" 
+               alt="Budi">
+        </td>
+        <td class="text-start">Angel</td>
+        <td>X TKJ 2</td>
+        <td><span class="badge bg-warning text-dark">Izin</span></td>
+        <td>
+          <button type="button" class="btn btn-sm btn-warning me-1">Edit</button>
+          <button type="button" class="btn btn-sm btn-danger">Hapus</button>
+        </td>
+      </tr>
+
+      <tr class="text-center">
+        <td>3</td>
+        <td>
+          <img src="https://i.pravatar.cc/40?img=3" 
+               class="rounded-circle" 
+               width="40" height="40" 
+               alt="Siti">
+        </td>
+        <td class="text-start">Agos</td>
+        <td>X DKV 1</td>
+        <td><span class="badge bg-danger">Tidak Hadir</span></td>
+        <td>
+          <button type="button" class="btn btn-sm btn-warning me-1">Edit</button>
+          <button type="button" class="btn btn-sm btn-danger">Hapus</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+
+
+  <!-- PAGINATION -->
+  <nav aria-label="Page navigation">
+    <ul class="pagination justify-content-center">
+      <li class="page-item disabled">
+        <a class="page-link">Previous</a>
+      </li>
+      <li class="page-item active">
+        <a class="page-link">1</a>
+      </li>
+      <li class="page-item">
+        <a class="page-link">2</a>
+      </li>
+      <li class="page-item">
+        <a class="page-link">Next</a>
+      </li>
+    </ul>
+  </nav>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-dark text-white text-center py-3">
+  <small>© 2026 Sistem Manajemen Siswa</small>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
